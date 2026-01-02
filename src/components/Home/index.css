@@ -1,0 +1,22 @@
+.logo {
+  padding: 30px;
+  margin-left: 40px;
+  width: 300px;
+}
+.logo-color {
+  background-color: #e8e8e8;
+}
+
+.flex {
+  display: flex;
+  margin: 40px;
+}
+ul {
+  display: flex;
+  margin: 40px;
+  flex-wrap: wrap;
+}
+
+li {
+  list-style-type: none;
+}

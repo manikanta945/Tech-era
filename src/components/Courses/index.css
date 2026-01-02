@@ -1,0 +1,36 @@
+.courseDiv {
+  display: flex;
+  margin: 40px;
+  border-radius: 20px;
+  box-shadow: 10px 20px 10px;
+}
+.flex {
+  display: flex;
+  flex-direction: row;
+}
+.anotherSide {
+  margin: 30px;
+  font-size: 28px;
+}
+
+.flex1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40vh;
+}
+
+.blue-white {
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.flex2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
